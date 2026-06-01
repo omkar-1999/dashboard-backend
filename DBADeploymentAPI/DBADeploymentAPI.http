@@ -1,0 +1,6 @@
+@DBADeploymentAPI_HostAddress = http://localhost:5132
+
+GET {{DBADeploymentAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
